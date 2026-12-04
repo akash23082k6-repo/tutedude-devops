@@ -1,5 +1,7 @@
 {
     "project": "Tutedude DevOps",
     "student": "Akash",
-    "message": "Hello from Flask API"
+    "message": "JSON updated successfully from Akash_new branch",
+    "version": 2,
+    "status": "Updated"
 }
